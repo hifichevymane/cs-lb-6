@@ -12,9 +12,15 @@
 
 #### Далі генеруємо та зберегаємо три тестові полігоні з різною кількостю вершин: N = 10, N = 50, N = 100.
 
+![1](https://github.com/hifichevymane/cs-lb-6/blob/main/images/polygon_10_vertices.png)
+
 #### Рис. 1 - Полігон 10 вершин
 
+![2](https://github.com/hifichevymane/cs-lb-6/blob/main/images/polygon_50_vertices.png)
+
 #### Рис. 2 - Полігон 50 вершин
+
+![3](https://github.com/hifichevymane/cs-lb-6/blob/main/images/polygon_100_vertices.png)
 
 #### Рис. 3 - Полігон 100 вершин
 
@@ -32,11 +38,15 @@
 
 #### Та будуємо графік залежності похибки від кількості точок M:
 
+![4](https://github.com/hifichevymane/cs-lb-6/blob/main/images/error_plot.png)
+
 #### Рис. 4 - Графік залежності похибки
 
 ### 4. Аналіз продуктивності (Benchmark)
 
 #### Виміряємо час виконання обчислень для всіх трьох методів (Shapely, Гаус, Монте-Карло з ) на полігонах різної складності (10, 50, 100, 1000 вершин) та з результатів створюємо графік порівняння:
+
+![5](https://github.com/hifichevymane/cs-lb-6/blob/main/images/time_benchmark.png)
 
 #### Рис. 5 - Графік порівняння
 
